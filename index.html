@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usep Sopian | Interior &amp; Architectural Designer</title>
+<meta name="description" content="Portfolio of Usep Sopian S.Ds., interior designer, architectural designer, 3D visualizer and drafter based in Surabaya, Indonesia.">
+<meta property="og:title" content="Usep Sopian | Interior &amp; Architectural Designer">
+<meta property="og:description" content="Portfolio of Usep Sopian S.Ds., interior designer, architectural designer, 3D visualizer and drafter based in Surabaya, Indonesia.">
+<meta name="theme-color" content="#F7F6F2">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMjQyNDI0Ii8+PHBhdGggZD0iTTE0IDE0djIyYTEwIDEwIDAgMCAwIDIwIDBWMTRNNTAgMjBoLTh2MTVoOHYxNUgzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjdGNkYyIiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4=" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display&display=swap">
+<style>
+/* Colors: change a value here to change it everywhere */
+:root {
+  --paper: #f7f6f2;
+  --ink: #242424;
+  --muted: #777777;
+  --accent: #b8a58c;
+  --line: #eae8e2;
+  --rule: rgb(36 36 36 / 0.16);
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --gap: clamp(1.5rem, 3vw, 3rem);
+  --space: clamp(4.5rem, 10vw, 9rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+body { background: var(--paper); color: var(--ink); font: 1.0625rem/1.65 var(--sans); font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, .lead, .statement, .neighbors strong, .explore { font-family: var(--serif); font-weight: 400; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance; }
+h1 { font-size: clamp(2.75rem, 7vw, 6.5rem); }
+h2 { font-size: clamp(2.25rem, 4.5vw, 4rem); }
+h3 { font-size: clamp(1.5rem, 2.2vw, 1.875rem); }
+p { text-wrap: pretty; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; height: auto; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+[hidden] { display: none !important; }
+.muted, dt, figcaption { color: var(--muted); }
+.shell { width: 100%; max-width: 100rem; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 4rem); }
+.section { padding-block: var(--space); }
+.split { display: grid; gap: var(--gap); }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--paper); }
+.site-header .shell { display: flex; align-items: center; justify-content: space-between; height: 4.5rem; }
+.logo { font: 1.5rem var(--serif); letter-spacing: -0.02em; }
+.menu-button { min-width: 2.75rem; min-height: 2.75rem; margin-right: -0.5rem; }
+.menu { display: none; position: absolute; inset: 100% 0 auto; height: calc(100dvh - 4.5rem); overflow-y: auto; padding: 1.5rem clamp(1.25rem, 4vw, 4rem); background: var(--paper); }
+.menu.open { display: block; }
+.menu a { display: block; padding: 1.1rem 0; border-bottom: 1px solid var(--line); font: 2.25rem/1.2 var(--serif); }
+
+/* Hero: the headline sits in a notch cut out of the image */
+.hero { position: relative; display: flex; flex-direction: column; min-height: calc(100svh - 4.5rem); }
+.hero-image { flex: 1; min-height: 42svh; position: relative; }
+.hero-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-text { position: relative; padding: 2rem clamp(1.25rem, 4vw, 4rem); background: var(--paper); }
+.hero-text h1 { font-size: clamp(2.5rem, 5.6vw, 5.75rem); line-height: 1.02; }
+.hero-text h1 span { display: block; }
+.hero-text p { max-width: 32rem; margin: 1.5rem 0; }
+.text-link { display: inline-block; padding-bottom: 0.2em; border-bottom: 1px solid; transition: border-color 0.3s; }
+.text-link:hover { border-color: var(--accent); }
+.hero-tag { display: none; }
+
+/* Introduction */
+.statement { font-size: clamp(1.625rem, 2.9vw, 2.75rem); line-height: 1.28; text-wrap: pretty; }
+.quick { display: grid; gap: 1.5rem 2rem; margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+
+/* Projects */
+.filters { display: flex; flex-wrap: wrap; gap: 0.25rem 2rem; margin: 2.5rem 0 3rem; padding-block: 1rem; border-block: 1px solid var(--line); }
+.filters button { padding: 0.5rem 0; color: var(--muted); border-bottom: 1px solid transparent; transition: color 0.2s; }
+.filters button:hover, .filters button[aria-pressed="true"] { color: var(--ink); }
+.filters button[aria-pressed="true"] { border-color: var(--ink); }
+.filters small { margin-left: 0.3em; }
+.cards { display: grid; gap: clamp(3.5rem, 6vw, 6rem) var(--gap); }
+.card-image { aspect-ratio: 3 / 2; overflow: hidden; background: var(--line); }
+.card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.card a:hover .card-image img { transform: scale(1.03); }
+.contain { background: #fff !important; }
+.contain img { object-fit: contain !important; }
+.card-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1.5rem; margin: 1.25rem 0 0.75rem; }
+.card-title h3 { text-decoration: underline transparent 1px; text-underline-offset: 6px; transition: text-decoration-color 0.3s; }
+.card a:hover h3 { text-decoration-color: var(--accent); }
+
+/* Lists with lines */
+.lined li, .lines > li { border-top: 1px solid var(--rule); }
+.lined li { padding-block: 0.9rem; }
+.lines > li { padding-block: clamp(1.5rem, 3vw, 3rem); }
+.two, .three { display: grid; gap: 0 var(--gap); }
+.two:not(.lined) { row-gap: 2rem; }
+.two h3 { margin-bottom: 0.5rem; }
+.expertise a { display: grid; gap: 0.5rem var(--gap); }
+.expertise a:hover h3 { color: var(--muted); }
+.expertise h3 { transition: color 0.3s; }
+
+/* About */
+.about-text > p { max-width: 42rem; margin-top: 1.5rem; font-size: 1.125rem; }
+.portrait { display: flex; align-items: flex-end; justify-content: center; height: min(46rem, 130vw); padding-top: 2.5rem; background: var(--line); }
+.portrait img { width: auto; height: 100%; }
+.philosophy { background: var(--line); }
+.philosophy .statement { max-width: 64rem; margin: 1.5rem 0 clamp(3.5rem, 6vw, 6rem); font-size: clamp(2rem, 4.6vw, 4.25rem); line-height: 1.14; }
+.principles { display: grid; gap: 2.5rem var(--gap); }
+.principles li { padding-top: 1.25rem; border-top: 1px solid rgb(36 36 36 / 0.25); }
+.principles p { margin-top: 0.75rem; }
+.stack > * + * { margin-top: 2.5rem; }
+.stack h3 { margin-bottom: 1rem; }
+
+/* Experience */
+.job { display: grid; gap: 1.25rem var(--gap); }
+.job li + li { margin-top: 0.5rem; }
+.job h4 { margin: 1.5rem 0 0.5rem; font-weight: 600; }
+.engagements li { display: grid; gap: 0 2rem; padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.software { display: grid; gap: 3rem var(--gap); margin-block: 3rem 4rem; }
+.software > div { padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+.software ul { margin-top: 1.25rem; font: 1.5rem/1.5 var(--serif); }
+
+/* Project detail */
+.project-header { padding-block: clamp(2rem, 4vw, 3.5rem); }
+.project-header > div { display: grid; gap: 1.5rem var(--gap); margin-top: clamp(2rem, 4vw, 3.5rem); align-items: end; }
+.project-header p { font-size: 1.125rem; }
+.cover { background: var(--line); }
+.cover button, .cover img { display: block; width: 100%; height: clamp(18rem, 75vw, calc(100svh - 4.5rem)); }
+.cover img { object-fit: cover; }
+.overview { display: grid; gap: 3rem var(--gap); padding-block: clamp(3.5rem, 7vw, 6rem); }
+.lead { font-size: clamp(1.5rem, 2.4vw, 2.25rem); line-height: 1.32; }
+.facts div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding-block: 0.75rem; border-top: 1px solid var(--rule); }
+.row { display: grid; gap: 2rem var(--gap); padding-block: clamp(3rem, 6vw, 5rem); border-top: 1px solid var(--rule); }
+.row h2 { font-size: clamp(1.875rem, 2.6vw, 2.25rem); }
+.row-content > * + * { margin-top: 2.5rem; }
+.row-content > p { max-width: 42rem; font-size: 1.125rem; }
+.row-content > p + p { margin-top: 1.25rem; }
+.zoomable { display: block; width: 100%; cursor: zoom-in; }
+.zoomable img { width: 100%; }
+figcaption { margin-top: 0.75rem; font-size: 0.9375rem; }
+.drawing .zoomable { padding: 1.25rem; background: #fff; border: 1px solid var(--line); }
+.drawing img { width: auto; max-height: 80vh; margin-inline: auto; object-fit: contain; }
+.drawings, .photos { display: grid; gap: 2rem; align-items: start; }
+.palette { display: grid; grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr)); row-gap: 1.5rem; font-size: 0.875rem; }
+.palette span { display: block; height: 9rem; margin-bottom: 0.5rem; border-block: 1px solid rgb(36 36 36 / 0.1); }
+.palette small { display: block; font-size: inherit; color: var(--muted); }
+.neighbors { display: grid; border-top: 1px solid var(--rule); }
+.neighbors a { padding: clamp(2rem, 4vw, 4rem) clamp(1.25rem, 4vw, 4rem); transition: background 0.3s; }
+.neighbors a:hover { background: var(--line); }
+.neighbors strong { display: block; margin-top: 0.75rem; font-size: clamp(1.75rem, 2.8vw, 2.25rem); }
+
+/* Contact and footer */
+.contact, .site-footer { background: var(--ink); color: var(--paper); }
+.contact p { max-width: 28rem; margin: 1.5rem 0 2.5rem; opacity: 0.78; }
+.button { display: inline-block; padding: 1rem 1.75rem; background: var(--paper); color: var(--ink); transition: background 0.3s; }
+.button:hover { background: var(--accent); }
+.channels a { display: grid; padding-block: 1.4rem; border-bottom: 1px solid rgb(247 246 242 / 0.2); font-size: 1.2rem; overflow-wrap: anywhere; transition: color 0.3s; }
+.channels li:first-child a { border-top: 1px solid rgb(247 246 242 / 0.2); }
+.channels a:hover { color: var(--accent); }
+.channels span { font-size: 1rem; opacity: 0.65; }
+.site-footer p { padding-block: 2rem; border-top: 1px solid rgb(247 246 242 / 0.15); font-size: 0.875rem; opacity: 0.75; }
+
+/* Image viewer */
+dialog { width: 100vw; max-width: none; height: 100dvh; max-height: none; border: 0; background: var(--ink); color: var(--paper); }
+dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+dialog img { width: 100%; height: 100%; object-fit: contain; }
+dialog div { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.5rem 1rem; font-size: 0.9375rem; text-align: center; }
+dialog button { min-height: 3rem; padding-inline: 0.75rem; }
+
+@media (min-width: 40rem) {
+  .two, .principles, .quick, .drawings, .software { grid-template-columns: repeat(2, 1fr); }
+  .three, .photos { grid-template-columns: repeat(3, 1fr); }
+  .principles, .quick { grid-template-columns: repeat(3, 1fr); }
+  .drawings figure:only-child { grid-column: 1 / -1; }
+  .neighbors { grid-template-columns: 1fr 1fr; }
+  .neighbors a + a { text-align: right; border-left: 1px solid var(--rule); }
+  .channels a { grid-template-columns: 8rem 1fr; }
+}
+
+@media (min-width: 48rem) {
+  .cards { grid-template-columns: 1fr 1fr; }
+  .expertise a { grid-template-columns: 1fr 1.2fr; align-items: baseline; }
+  .engagements li { grid-template-columns: 1.25fr 1fr 9rem; }
+}
+
+@media (min-width: 64rem) {
+  .menu-button { display: none; }
+  .menu { display: flex; gap: 2.5rem; position: static; height: auto; padding: 0; overflow: visible; }
+  .menu a { padding: 0.25rem 0; border-color: transparent; font: 0.9375rem var(--sans); transition: border-color 0.3s; }
+  .menu a:hover { border-color: var(--accent); }
+  .hero-image { position: absolute; inset: 0; }
+  .hero-text { width: min(62rem, 68vw); margin-top: auto; padding-block: 3rem 2.5rem; }
+  .hero-tag { display: block; position: absolute; right: 0; bottom: 0; padding: 1rem 1.5rem; background: var(--paper); font-size: 0.875rem; }
+  .split, .row { grid-template-columns: 4fr 8fr; }
+  .split.wide { grid-template-columns: 7fr 5fr; }
+  .row h2, .sticky { position: sticky; top: 7rem; align-self: start; }
+  .project-header > div { grid-template-columns: 8fr 4fr; }
+  .overview { grid-template-columns: 7fr 4fr; justify-content: space-between; column-gap: 8%; }
+  .job { grid-template-columns: 3fr 4fr 5fr; }
+  .software { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="shell">
+    <a class="logo" href="#home">Usep Sopian</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#projects">Projects</a>
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ==================== HOME ==================== -->
+<div class="view" id="home">
+
+  <section class="hero">
+    <div class="hero-image"><img src="public/images/projects/pos-bloc-surabaya/cover.jpg" alt="Render of the Pos Bloc Surabaya Great Hall with exposed timber roof, curved seating and indoor trees" width="2304" height="1296"></div>
+    <div class="hero-text">
+      <h1><span>Designing Spaces.</span>
+<span>Creating Experiences.</span></h1>
+      <p>I am an interior and architectural designer based in Surabaya, Indonesia. I take projects from first concept through 3D visualization to the drawings a workshop can build from.</p>
+      <a class="text-link" href="#projects">See the projects</a>
+    </div>
+    <a class="hero-tag" href="#project/pos-bloc-surabaya">Pos Bloc Surabaya, 2025</a>
+  </section>
+
+  <section class="shell section split">
+    <ul class="muted"><li>Interior Designer</li>
+<li>Architectural Designer</li>
+<li>3D Visualizer</li>
+<li>Drafter</li></ul>
+    <div>
+      <p class="statement">My projects range from a cruise terminal in Bali to a heritage post office, bank offices and private homes. In each one I look for what belongs to the place, then plan how people will move through it.</p>
+      <dl class="quick">
+        <div><dt>Professional experience</dt><dd>2+ years</dd></div>
+        <div><dt>Education</dt><dd>Bachelor’s Degree in Interior Design (S.Ds.)</dd></div>
+        <div><dt>Location</dt><dd>Surabaya, Indonesia</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="shell" id="projects">
+    <h2>Projects</h2>
+    <div class="filters" role="group" aria-label="Filter projects by category">
+      <button type="button" data-filter="All" aria-pressed="true">All<small>8</small></button>
+      <button type="button" data-filter="Interior Design" aria-pressed="false">Interior Design<small>7</small></button>
+<button type="button" data-filter="Interior Architecture" aria-pressed="false">Interior Architecture<small>2</small></button>
+<button type="button" data-filter="Commercial Interior" aria-pressed="false">Commercial Interior<small>3</small></button>
+<button type="button" data-filter="Hospitality" aria-pressed="false">Hospitality<small>1</small></button>
+<button type="button" data-filter="Architecture" aria-pressed="false">Architecture<small>2</small></button>
+<button type="button" data-filter="Masterplanning" aria-pressed="false">Masterplanning<small>1</small></button>
+<button type="button" data-filter="3D Visualization" aria-pressed="false">3D Visualization<small>3</small></button>
+    </div>
+    <ul class="cards">
+<li class="card" data-categories="Interior Architecture|Commercial Interior|Interior Design">
+  <a href="#project/benoa-cruise-terminal">
+    <div class="card-image"><img src="public/images/projects/benoa-cruise-terminal/cover.jpg" alt="Departure lounge with slatted timber ceiling, carved stone relief and curved terracotta seating" width="2688" height="1512" loading="lazy"></div>
+    <div class="card-title">
+      <h3>Benoa Cruise Terminal</h3>
+      <p class="muted">Interior Architecture, 2026</p>
+    </div>
+    <p>A departure interior for Bali’s cruise gateway, with carved stone relief, a slatted timber ceiling and a floor patterned like waves.</p>
+  </a>
+</li>
+
+<li class="card" data-categories="Hospitality|Interior Architecture|Interior Design">
+  <a href="#project/pos-bloc-surabaya">
+    <div class="card-image"><img src="public/images/projects/pos-bloc-surabaya/cover.jpg" alt="Great Hall with exposed timber roof, ribbon ceiling feature, curved sofas and indoor trees" width="2304" height="1296" loading="lazy"></div>
+    <div class="card-title">
+      <h3>Pos Bloc Surabaya</h3>
+      <p class="muted">Hospitality, 2025</p>
+    </div>
+    <p>Adaptive reuse of a former post office’s Great Hall as a flexible place for exhibitions, performances, food and local history.</p>
+  </a>
+</li>
+
+<li class="card" data-categories="Architecture|Interior Design|3D Visualization">
+  <a href="#project/contemporary-residence">
+    <div class="card-image"><img src="public/images/projects/contemporary-residence/cover.jpg" alt="Dining area with timber and marble table beside a glass wall and planted courtyard" width="2304" height="1296" loading="lazy"></div>
+    <div class="card-title">
+      <h3>Contemporary Residence</h3>
+      <p class="muted">Architecture, 2025</p>
+    </div>
+    <p>A house in exposed concrete, natural stone and timber, opened to its garden through full-height glass.</p>
+  </a>
+</li>
+
+<li class="card" data-categories="Commercial Interior|Interior Design">
+  <a href="#project/its-actuarial-lobby">
+    <div class="card-image"><img src="public/images/projects/its-actuarial-lobby/cover.jpg" alt="Render of the lobby with teal columns, shared tables and benches" width="1536" height="864" loading="lazy"></div>
+    <div class="card-title">
+      <h3>ITS Actuarial Science Lobby</h3>
+      <p class="muted">Commercial Interior</p>
+    </div>
+    <p>A built university lobby that works as a public co-working space, with data and world maps drawn into its walls.</p>
+  </a>
+</li>
+
+<li class="card" data-categories="Commercial Interior|Interior Design">
+  <a href="#project/bank-jatim-office">
+    <div class="card-image"><img src="public/images/projects/bank-jatim-office/cover.jpg" alt="Open office with clustered desks, blue columns and hexagonal stools" width="1536" height="864" loading="lazy"></div>
+    <div class="card-title">
+      <h3>Bank Jatim Office</h3>
+      <p class="muted">Commercial Interior</p>
+    </div>
+    <p>An open workplace for several bank divisions, organized around the efficiency of a honeycomb.</p>
+  </a>
+</li>
+
+<li class="card" data-categories="Masterplanning|Architecture|3D Visualization">
+  <a href="#project/its-lake-landscape">
+    <div class="card-image"><img src="public/images/projects/its-lake-landscape/cover.jpg" alt="Lakeside entrance steps and crossing at sunset" width="1152" height="648" loading="lazy"></div>
+    <div class="card-title">
+      <h3>ITS Lake Landscape</h3>
+      <p class="muted">Masterplanning</p>
+    </div>
+    <p>A campus lake turned from passive scenery into public space for gathering, discussion and student events.</p>
+  </a>
+</li>
+
+<li class="card" data-categories="Interior Design|3D Visualization">
+  <a href="#project/modern-tropical-residence">
+    <div class="card-image"><img src="public/images/projects/modern-tropical-residence/cover.jpg" alt="Kitchen with dark timber cabinets, stone island and glass pendants" width="2000" height="1500" loading="lazy"></div>
+    <div class="card-title">
+      <h3>Modern Tropical Residence</h3>
+      <p class="muted">Interior Design</p>
+    </div>
+    <p>A calm home interior of dark timber, stone and lush planting under warm light.</p>
+  </a>
+</li>
+
+<li class="card" data-categories="Interior Design">
+  <a href="#project/furniture-drawings">
+    <div class="card-image contain"><img src="public/images/projects/furniture-drawings/cover.jpg" alt="Exploded axonometric of a cabinet with teal doors" width="947" height="755" loading="lazy"></div>
+    <div class="card-title">
+      <h3>Furniture &amp; Signage Drawings</h3>
+      <p class="muted">Interior Design</p>
+    </div>
+    <p>Dimensioned drawings for desks, cabinets, wall ornament and totem signage, with materials and finishes specified.</p>
+  </a>
+</li></ul>
+  </section>
+
+  <!-- ========== EXPERTISE ========== -->
+  <section class="shell section split">
+    <h2 class="sticky">Expertise</h2>
+    <ul class="lines expertise">
+      <li><a href="#projects" data-filter="Interior Design"><h3>Interior Design</h3><p>Concept, space planning, material and furniture selection for homes, offices and public interiors.</p></a></li>
+<li><a href="#projects" data-filter="Commercial Interior"><h3>Commercial &amp; Hospitality</h3><p>Workplaces, lobbies, terminals and social spaces planned around circulation and identity.</p></a></li>
+<li><a href="#projects" data-filter="Architecture"><h3>Architecture &amp; Site</h3><p>Residential exteriors, campus landscape and public space, from site reading to modeled proposal.</p></a></li>
+<li><a href="#projects" data-filter="3D Visualization"><h3>3D Visualization</h3><p>Still renders, animation and virtual tours that let clients judge a space before it exists.</p></a></li>
+    </ul>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="shell split wide" id="about" style="padding-bottom: var(--space)">
+    <div class="about-text">
+      <h2>About me</h2>
+      <p class="muted">Usep Sopian S.Ds., Interior Designer, Architectural Designer, 3D Visualizer, Drafter</p>
+      <p>I studied Interior Design at Institut Teknologi Sepuluh Nopember (ITS) in Surabaya, graduating with a GPA of 3.90 out of 4.00. Alongside my studies I worked at CV. Griyanggita Rumah Desain, preparing designs, technical drawings and material schemes for offices, campus interiors and public landscape.</p>
+<p>Before university I worked on the production floor of a furniture manufacturer, drilling, routing and setting out hardware. It taught me how a drawing is read by the person who has to build it, and I still detail with that person in mind.</p>
+<p>My work also extends to 3D visualization, animation and virtual reality, including disaster-education VR with ITS and BPBD and a digital twin of the HOS Tjokroaminoto Museum.</p>
+    </div>
+    <div class="portrait"><img src="public/images/profile/portrait.png" alt="Portrait of Usep Sopian seated on a stool in a burgundy suit" width="456" height="1191" loading="lazy"></div>
+  </section>
+
+  <section class="philosophy section">
+    <div class="shell">
+      <p class="muted">Design philosophy</p>
+      <p class="statement">A space should be understood by the people who use it and buildable by the people who make it.</p>
+      <ul class="principles">
+        <li><h3>Start from place</h3><p>Local culture, history and site conditions give a project its identity. I look for them before choosing a style.</p></li>
+<li><h3>Plan the movement</h3><p>Circulation and zoning come first. Form, material and light then support how people actually move and gather.</p></li>
+<li><h3>Draw it to be built</h3><p>A render persuades, a drawing delivers. I carry ideas through to dimensions, materials and joints.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="shell section split wide">
+    <div>
+      <h2 style="margin-bottom: 2.5rem">Education</h2>
+      <ul class="lines">
+        <li><p class="muted">2022 – 2026</p><h3>Institut Teknologi Sepuluh Nopember (ITS)</h3><p>Bachelor’s Degree in Interior Design (S.Ds.)</p><p class="muted">Surabaya, Indonesia, GPA 3.90 / 4.00</p></li>
+<li><p class="muted">2017 – 2020</p><h3>SMA Negeri 1 Cibadak</h3><p>Senior High School, Mathematics and Natural Sciences</p><p class="muted">Sukabumi, Indonesia</p></li>
+      </ul>
+    </div>
+    <div class="stack">
+      <div><h3>Interests</h3><ul><li>Interior Architecture</li>
+<li>Commercial Interior</li>
+<li>Hospitality Design</li>
+<li>Architecture</li>
+<li>Spatial Planning</li>
+<li>3D Visualization</li>
+<li>Design Development</li></ul></div>
+      <div><h3>Languages</h3><ul><li>Indonesian <span class="muted">Native</span></li>
+<li>English <span class="muted">Intermediate</span></li></ul></div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section class="shell" id="experience">
+    <h2 style="margin-bottom: 3rem">Experience</h2>
+    <ol class="lines">
+      <li class="job">
+        <div class="muted"><p>Aug 2024 – Aug 2026</p><p>Surabaya, Indonesia</p></div>
+        <div><h3>CV. Griyanggita Rumah Desain</h3><p class="muted">Interior Design Intern</p></div>
+        <div>
+          <ul><li>Produced furniture production drawings and material specifications</li>
+<li>Assisted with working drawings for buildings</li>
+<li>Developed designs, 3D models and material schemes for project execution</li></ul>
+          <h4>Key achievements</h4><ul><li>Contributed to the SDMO ITS Office, Bank Jatim Office, Benoa Port Terminal and ITS Lake projects</li>
+<li>Worked on the ITS Actuarial Science lobby, a redesign that has since been built</li></ul>
+        </div>
+      </li>
+<li class="job">
+        <div class="muted"><p>University years – Present</p><p>Indonesia</p></div>
+        <div><h3>Freelance</h3><p class="muted">Interior Designer</p></div>
+        <div>
+          <ul><li>Interior concept development and 3D modeling</li>
+<li>3D working drawings and technical drawings</li>
+<li>Rendering and animation</li></ul>
+          
+        </div>
+      </li>
+<li class="job">
+        <div class="muted"><p>Jan 2023 – 2026</p><p>Surabaya, Indonesia</p></div>
+        <div><h3>Interior Science and Technology Laboratory, ITS</h3><p class="muted">Laboratory Assistant</p></div>
+        <div>
+          <ul><li>Compiled and archived laboratory documents</li>
+<li>Organized duty schedules and reported on completed work</li>
+<li>Assisted with intellectual property rights (IPR) applications</li></ul>
+          
+        </div>
+      </li>
+<li class="job">
+        <div class="muted"><p>Mar 2021 – Oct 2021</p><p>Sukabumi, Indonesia</p></div>
+        <div><h3>PT. Olympic Furniture Gemilang</h3><p class="muted">Production Operator</p></div>
+        <div>
+          <ul><li>Drilled and routed furniture components to design</li>
+<li>Set bolt layouts for different furniture types by computer</li>
+<li>Checked every component against specification before market release</li></ul>
+          
+        </div>
+      </li>
+    </ol>
+    <h3 style="margin: 2rem 0 1.5rem">Research and engagements</h3>
+    <ul class="engagements">
+      <li><p>Strategic Research Grant (SRG)</p><p class="muted">Research team member, academic writing</p><p class="muted">2026</p></li>
+<li><p>HETI YoungPreneurship, Reka Ruang</p><p class="muted">CEO, funded creative-industry business idea</p><p class="muted">2025 – 2026</p></li>
+<li><p>VR Disaster Education II, ITS and BPBD</p><p class="muted">Division lead, modeling and rendering</p><p class="muted">2025 – 2026</p></li>
+<li><p>Flagship HETI: Pos Bloc Surabaya animation</p><p class="muted">Division lead, modeling and rendering</p><p class="muted">Feb – Apr 2025</p></li>
+<li><p>VR Disaster Education I, ITS and BPBD</p><p class="muted">Division lead, modeling and rendering</p><p class="muted">2024 – 2025</p></li>
+<li><p>Virtual Tour, Majapahit Technology Islamic Boarding School</p><p class="muted">Division lead</p><p class="muted">Apr – Sep 2024</p></li>
+<li><p>Flagship HETI: PTPN Surabaya animation</p><p class="muted">Modeling and rendering</p><p class="muted">Jan – Mar 2024</p></li>
+<li><p>Secretary to the Minister of Relations</p><p class="muted">Student organization</p><p class="muted">Jan 2024 – Jan 2025</p></li>
+<li><p>Spasial 2024</p><p class="muted">Decoration expert staff</p><p class="muted">Sep 2023 – Mar 2024</p></li>
+<li><p>Digital Twin, HOS Tjokroaminoto Museum</p><p class="muted">3D scan cleanup and texturing in Blender</p><p class="muted">May – Oct 2023</p></li>
+<li><p>Temu Karya Mahasiswa Desain Interior Indonesia XVI</p><p class="muted">Secretary</p><p class="muted">Mar – Oct 2023</p></li>
+    </ul>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="shell section" id="skills">
+    <h2>Skills</h2>
+    <div class="software">
+      <div><p class="muted">Drafting &amp; Modeling</p><ul><li>AutoCAD</li>
+<li>SketchUp</li>
+<li>LayOut</li>
+<li>Blender</li>
+<li>Fusion 360</li></ul></div>
+<div><p class="muted">Rendering &amp; Visualization</p><ul><li>V-Ray</li>
+<li>D5 Render</li>
+<li>Enscape</li>
+<li>Twinmotion</li>
+<li>3DVista</li></ul></div>
+<div><p class="muted">Graphics &amp; Presentation</p><ul><li>Adobe Photoshop</li>
+<li>Adobe Illustrator</li>
+<li>Adobe InDesign</li>
+<li>Canva</li>
+<li>Filmora</li></ul></div>
+<div><p class="muted">Documentation</p><ul><li>Microsoft Office</li>
+<li>Google Workspace</li></ul></div>
+    </div>
+    <p class="muted" style="margin-bottom: 1rem">Professional skills</p>
+    <ul class="lined three"><li>Design thinking</li>
+<li>Creative thinking</li>
+<li>Problem solving</li>
+<li>Attention to detail</li>
+<li>Research</li>
+<li>Communication</li>
+<li>Teamwork and collaboration</li>
+<li>Time management</li>
+<li>Adaptability</li></ul>
+  </section>
+</div>
+
+<!-- ==================== PROJECT: Benoa Cruise Terminal ==================== -->
+<article class="view" id="project/benoa-cruise-terminal" data-title="Benoa Cruise Terminal" hidden>
+  <header class="shell project-header">
+    <a class="muted" href="#projects">&larr; All projects</a>
+    <div>
+      <h1>Benoa Cruise Terminal</h1>
+      <p>A departure interior for Bali’s cruise gateway, with carved stone relief, a slatted timber ceiling and a floor patterned like waves.</p>
+    </div>
+  </header>
+  <div class="cover">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="" aria-label="Enlarge image: Departure lounge with slatted timber ceiling, carved stone relief and curved terracotta seating"><img src="public/images/projects/benoa-cruise-terminal/cover.jpg" alt="Departure lounge with slatted timber ceiling, carved stone relief and curved terracotta seating" width="2688" height="1512" loading="lazy"></button>
+  
+</figure></div>
+  <div class="shell">
+    <section class="overview">
+      <div class="lead"><p>This final project redesigns the departure area of Benoa Cruise Terminal on Jalan Dermaga II, Denpasar. The approach, Balinese Contemporary Gateway, aims to improve the passenger experience from the entrance to the boarding bridge.</p></div>
+      <dl class="facts"><div><dt>Category</dt><dd>Interior Architecture, Commercial Interior, Interior Design</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div><dt>Location</dt><dd>Benoa Harbour, Denpasar, Bali</dd></div>
+<div><dt>Project type</dt><dd>Academic final project</dd></div>
+<div><dt>Role</dt><dd>Interior designer</dd></div>
+<div><dt>Software</dt><dd>SketchUp, Enscape, LayOut, AutoCAD</dd></div></dl>
+    </section>
+    
+<section class="row">
+  <h2>Background and objectives</h2>
+  <div class="row-content"><p>A cruise terminal is often the first and last interior a traveler sees in Bali. It has to handle security, ticketing, baggage, immigration and customs efficiently, and still feel like it belongs to the island.</p><ul class="lined two"><li>Keep circulation through the main waiting lounge open and unobstructed</li>
+<li>Improve thermal and ergonomic comfort for waiting passengers</li>
+<li>Bring biophilic elements into the interior</li>
+<li>Express Balinese culture in a contemporary, international language</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design concept</h2>
+  <div class="row-content"><p>The concept draws on the Balinese philosophies of Tri Hita Karana and Tri Angga and translates them into a clean, bold interior. Traditional ornament such as Pepatran is deconstructed into modern interior elements.</p>
+<p>The result is a maritime gateway that works as an efficient terminal and gives travelers an authentic, memorable sense of place.</p>
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Moodboard: cultural references, materials, color and furniture" aria-label="Enlarge image: Moodboard with Balinese references, materials, colors and furniture"><img src="public/images/projects/benoa-cruise-terminal/moodboard.jpg" alt="Moodboard with Balinese references, materials, colors and furniture" width="2066" height="1262" loading="lazy"></button>
+  <figcaption>Moodboard: cultural references, materials, color and furniture</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Design approach</h2>
+  <div class="row-content"><ul class="two"><li><h3>Balinese contemporary</h3><p>Local Balinese culture combined with modern design.</p></li>
+<li><h3>Gateway experience</h3><p>An open, inviting first and last impression.</p></li>
+<li><h3>Warm and welcoming</h3><p>A comfortable atmosphere for every passenger.</p></li>
+<li><h3>Functional flow</h3><p>Efficient planning and clear circulation.</p></li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design development</h2>
+  <div class="row-content"><p>Four elements carry the design: a ceiling feature inspired by ocean waves, check-in counters with woven and marble accents, Balinese relief as wall art, and a floor pattern drawn from the movement of water.</p>
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Furniture layout of the selected area" aria-label="Enlarge image: Furniture layout plan of the selected lounge area"><img src="public/images/projects/benoa-cruise-terminal/lounge-layout.jpg" alt="Furniture layout plan of the selected lounge area" width="489" height="436" loading="lazy"></button>
+  <figcaption>Furniture layout of the selected area</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Space planning</h2>
+  <div class="row-content"><p>The ground floor is the main passenger gateway, integrating security, ticketing, baggage check-in, immigration and customs, with a direct transition to the departure lounge or the pier.</p>
+<p>The second floor is the sterile zone and final departure lounge, with duty-free shops, local handicrafts and a café. Large glass walls look out to the pier and sea, and boarding gates connect to the ship by bridge.</p>
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Functions and passenger route across both floors" aria-label="Enlarge image: Exploded axonometric of both terminal floors with labeled functions"><img src="public/images/projects/benoa-cruise-terminal/axonometric.jpg" alt="Exploded axonometric of both terminal floors with labeled functions" width="2448" height="3391" loading="lazy"></button>
+  <figcaption>Functions and passenger route across both floors</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Material and color</h2>
+  <div class="row-content"><p>Natural colors keep the terminal calm, elegant and warm. Terracotta leather seating provides the accent.</p><ul class="palette"><li><span style="background:#C4B5A5"></span>Sand<small>#C4B5A5</small></li>
+<li><span style="background:#A6927A"></span>Taupe<small>#A6927A</small></li>
+<li><span style="background:#6B4423"></span>Timber brown<small>#6B4423</small></li>
+<li><span style="background:#241715"></span>Ebony<small>#241715</small></li>
+<li><span style="background:#DCAA66"></span>Brass<small>#DCAA66</small></li>
+<li><span style="background:#445649"></span>Deep green<small>#445649</small></li>
+<li><span style="background:#B95833"></span>Terracotta<small>#B95833</small></li></ul><ul class="lined three"><li>Sintered stone</li>
+<li>Wood</li>
+<li>Rattan</li>
+<li>Carved relief</li>
+<li>Metal</li>
+<li>Fabric</li>
+<li>Paras stone</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Technical drawings</h2>
+  <div class="row-content"><div class="drawings">
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Site plan" aria-label="Enlarge image: Site plan of Benoa harbour"><img src="public/images/projects/benoa-cruise-terminal/site-plan.jpg" alt="Site plan of Benoa harbour" width="1065" height="542" loading="lazy"></button>
+  <figcaption>Site plan</figcaption>
+</figure>
+
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Ground floor plan" aria-label="Enlarge image: Ground floor plan of the terminal"><img src="public/images/projects/benoa-cruise-terminal/ground-floor-plan.jpg" alt="Ground floor plan of the terminal" width="776" height="548" loading="lazy"></button>
+  <figcaption>Ground floor plan</figcaption>
+</figure>
+
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Second floor plan" aria-label="Enlarge image: Second floor plan of the terminal"><img src="public/images/projects/benoa-cruise-terminal/upper-floor-plan.jpg" alt="Second floor plan of the terminal" width="544" height="316" loading="lazy"></button>
+  <figcaption>Second floor plan</figcaption>
+</figure>
+
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Section A–A′, selected area" aria-label="Enlarge image: Section through the lounge showing the relief wall"><img src="public/images/projects/benoa-cruise-terminal/lounge-section.jpg" alt="Section through the lounge showing the relief wall" width="710" height="403" loading="lazy"></button>
+  <figcaption>Section A–A′, selected area</figcaption>
+</figure></div></div>
+</section>
+    
+<section class="row">
+  <h2>3D visualization</h2>
+  <div class="row-content">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Departure entrance" aria-label="Enlarge image: Terminal entrance with stone columns and timber ceiling"><img src="public/images/projects/benoa-cruise-terminal/arrival-hall.jpg" alt="Terminal entrance with stone columns and timber ceiling" width="2304" height="1296" loading="lazy"></button>
+  <figcaption>Departure entrance</figcaption>
+</figure>
+
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Waiting lounge and relief wall" aria-label="Enlarge image: Waiting lounge facing the carved relief wall"><img src="public/images/projects/benoa-cruise-terminal/lounge-relief-wall.jpg" alt="Waiting lounge facing the carved relief wall" width="2304" height="1296" loading="lazy"></button>
+  <figcaption>Waiting lounge and relief wall</figcaption>
+</figure></div>
+</section>
+    
+  </div>
+  <nav class="neighbors" aria-label="More projects">
+    <a href="#project/furniture-drawings"><span class="muted">&larr; Previous project</span><strong>Furniture &amp; Signage Drawings</strong></a>
+    <a href="#project/pos-bloc-surabaya"><span class="muted">Next project &rarr;</span><strong>Pos Bloc Surabaya</strong></a>
+  </nav>
+</article>
+
+<!-- ==================== PROJECT: Pos Bloc Surabaya ==================== -->
+<article class="view" id="project/pos-bloc-surabaya" data-title="Pos Bloc Surabaya" hidden>
+  <header class="shell project-header">
+    <a class="muted" href="#projects">&larr; All projects</a>
+    <div>
+      <h1>Pos Bloc Surabaya</h1>
+      <p>Adaptive reuse of a former post office’s Great Hall as a flexible place for exhibitions, performances, food and local history.</p>
+    </div>
+  </header>
+  <div class="cover">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="" aria-label="Enlarge image: Great Hall with exposed timber roof, ribbon ceiling feature, curved sofas and indoor trees"><img src="public/images/projects/pos-bloc-surabaya/cover.jpg" alt="Great Hall with exposed timber roof, ribbon ceiling feature, curved sofas and indoor trees" width="2304" height="1296" loading="lazy"></button>
+  
+</figure></div>
+  <div class="shell">
+    <section class="overview">
+      <div class="lead"><p>An interior proposal for the Great Hall of Pos Bloc Surabaya. It uses adaptive reuse to support both historical preservation and creative activity.</p></div>
+      <dl class="facts"><div><dt>Category</dt><dd>Hospitality, Interior Architecture, Interior Design</dd></div>
+<div><dt>Year</dt><dd>2025</dd></div>
+<div><dt>Location</dt><dd>Jalan Kebon Rojo, Surabaya, East Java</dd></div>
+<div><dt>Project type</dt><dd>Academic studio project</dd></div>
+<div><dt>Role</dt><dd>Interior designer</dd></div></dl>
+    </section>
+    
+<section class="row">
+  <h2>Background and objectives</h2>
+  <div class="row-content"><p>The hall belongs to a former post office, a heritage building converted into a creative public space. The redesign had to preserve its historical character and make it more appealing to tourists and a younger generation.</p>
+<p>The site analysis mapped nodes, edges, paths, districts and landmarks around the building. It stands near the junctions of Jalan Kebon Rojo, Jalan Veteran and Jalan Pahlawan, in an area of offices, schools and commerce.</p><ul class="lined two"><li>Preserve significant historical elements of the hall</li>
+<li>Add facilities and flexible layouts for exhibitions, performances and community events</li>
+<li>Use the space as a medium for historical education</li>
+<li>Provide food and communal areas that support the local creative economy</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design concept</h2>
+  <div class="row-content"><p>The core concept is adaptive reuse: keep the significant historical elements and add facilities that turn the Great Hall into a vibrant creative space. A history center with illuminated displays lets visitors learn the story of the building itself.</p>
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Moodboard and design concept" aria-label="Enlarge image: Moodboard around an axonometric of the Great Hall"><img src="public/images/projects/pos-bloc-surabaya/moodboard.jpg" alt="Moodboard around an axonometric of the Great Hall" width="2244" height="1371" loading="lazy"></button>
+  <figcaption>Moodboard and design concept</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Design approach</h2>
+  <div class="row-content"><ul class="two"><li><h3>Read the site</h3><p>Map paths, nodes and landmarks around the building.</p></li>
+<li><h3>Keep the heritage</h3><p>Preserve the elements that carry its history.</p></li>
+<li><h3>Add flexibility</h3><p>Movable seating adapts the hall to events and daily use.</p></li>
+<li><h3>Tell the story</h3><p>Make local history part of the interior.</p></li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design development</h2>
+  <div class="row-content"><p>Every form refers to the identity of Pos Bloc, including its arched silhouette. Tree-like columns act as accents and symbolize history, plants bring the outdoors into the hall, and a suspended ribbon marks the ceiling.</p>
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Existing building" aria-label="Enlarge image: Black and white photograph of the existing post office building"><img src="public/images/projects/pos-bloc-surabaya/existing-building.jpg" alt="Black and white photograph of the existing post office building" width="904" height="374" loading="lazy"></button>
+  <figcaption>Existing building</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Space planning</h2>
+  <div class="row-content"><p>The center of the hall holds the history displays and flexible seating. Rooms along the sides take food tenants, discussion rooms, galleries and workshops for creative communities.</p>
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Great Hall and side rooms" aria-label="Enlarge image: Axonometric of the Great Hall and its side rooms"><img src="public/images/projects/pos-bloc-surabaya/hall-axonometric.jpg" alt="Axonometric of the Great Hall and its side rooms" width="655" height="361" loading="lazy"></button>
+  <figcaption>Great Hall and side rooms</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Material and color</h2>
+  <div class="row-content"><p>Earthy brown, olive green and terracotta join black to reinforce the hall’s heritage, while bright yellow adds energy for modern creative activity.</p><ul class="palette"><li><span style="background:#000000"></span>Black<small>#000000</small></li>
+<li><span style="background:#FDC513"></span>Bright yellow<small>#FDC513</small></li>
+<li><span style="background:#543A15"></span>Dark brown<small>#543A15</small></li>
+<li><span style="background:#556415"></span>Olive green<small>#556415</small></li>
+<li><span style="background:#E48339"></span>Terracotta<small>#E48339</small></li></ul><ul class="lined three"><li>Green wall tile</li>
+<li>Dark wood flooring</li>
+<li>Exposed timber ceiling</li>
+<li>Patterned floor tile</li>
+<li>Wall ornament</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Technical drawings</h2>
+  <div class="row-content"><div class="drawings">
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Front elevation" aria-label="Enlarge image: Front elevation of the building"><img src="public/images/projects/pos-bloc-surabaya/facade-elevation.jpg" alt="Front elevation of the building" width="2298" height="335" loading="lazy"></button>
+  <figcaption>Front elevation</figcaption>
+</figure></div></div>
+</section>
+    
+<section class="row">
+  <h2>3D visualization</h2>
+  <div class="row-content">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Communal seating and history center" aria-label="Enlarge image: Great Hall with circular seating and history displays"><img src="public/images/projects/pos-bloc-surabaya/great-hall-side.jpg" alt="Great Hall with circular seating and history displays" width="2688" height="1512" loading="lazy"></button>
+  <figcaption>Communal seating and history center</figcaption>
+</figure></div>
+</section>
+    
+  </div>
+  <nav class="neighbors" aria-label="More projects">
+    <a href="#project/benoa-cruise-terminal"><span class="muted">&larr; Previous project</span><strong>Benoa Cruise Terminal</strong></a>
+    <a href="#project/contemporary-residence"><span class="muted">Next project &rarr;</span><strong>Contemporary Residence</strong></a>
+  </nav>
+</article>
+
+<!-- ==================== PROJECT: Contemporary Residence ==================== -->
+<article class="view" id="project/contemporary-residence" data-title="Contemporary Residence" hidden>
+  <header class="shell project-header">
+    <a class="muted" href="#projects">&larr; All projects</a>
+    <div>
+      <h1>Contemporary Residence</h1>
+      <p>A house in exposed concrete, natural stone and timber, opened to its garden through full-height glass.</p>
+    </div>
+  </header>
+  <div class="cover">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="" aria-label="Enlarge image: Dining area with timber and marble table beside a glass wall and planted courtyard"><img src="public/images/projects/contemporary-residence/cover.jpg" alt="Dining area with timber and marble table beside a glass wall and planted courtyard" width="2304" height="1296" loading="lazy"></button>
+  
+</figure></div>
+  <div class="shell">
+    <section class="overview">
+      <div class="lead"><p>A competition project for a modern contemporary house, covering both the exterior and the interior.</p></div>
+      <dl class="facts"><div><dt>Category</dt><dd>Architecture, Interior Design, 3D Visualization</dd></div>
+<div><dt>Year</dt><dd>2025</dd></div>
+<div><dt>Project type</dt><dd>Competition project</dd></div>
+<div><dt>Role</dt><dd>Designer and 3D visualizer</dd></div>
+<div><dt>Software</dt><dd>SketchUp, Enscape, LayOut</dd></div></dl>
+    </section>
+    
+<section class="row">
+  <h2>Objectives</h2>
+  <div class="row-content"><ul class="lined two"><li>Give the exterior an elegant, bold character</li>
+<li>Create a strong visual connection between inside and outside</li>
+<li>Keep the open-plan interior spacious and comfortable</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design concept</h2>
+  <div class="row-content"><p>The exterior combines exposed concrete, natural stone, wood and black accents. Large glass openings bring in natural light, and greenery softens the façade.</p>
+<p>Inside, natural stone, wood, neutral tones and soft brown accents create a warmer character. Layered ambient lighting and a sculptural chandelier add visual interest.</p>
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Street view at dusk" aria-label="Enlarge image: Street view of the house at dusk"><img src="public/images/projects/contemporary-residence/street-view.jpg" alt="Street view of the house at dusk" width="1536" height="864" loading="lazy"></button>
+  <figcaption>Street view at dusk</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Design approach</h2>
+  <div class="row-content"><ul class="two"><li><h3>Material contrast</h3><p>Concrete and black accents against timber and stone.</p></li>
+<li><h3>Open to the garden</h3><p>Full-height glazing connects rooms to the landscape.</p></li>
+<li><h3>Layered light</h3><p>Warm white lighting on wood elements and planting.</p></li></ul></div>
+</section>
+    
+    
+<section class="row">
+  <h2>Space planning</h2>
+  <div class="row-content"><p>The open-plan layout keeps the living and dining areas spacious. Floor-to-ceiling windows maximize natural light and keep the outdoor landscape in view.</p></div>
+</section>
+    
+<section class="row">
+  <h2>Material and color</h2>
+  <div class="row-content"><p>Refined natural materials in a neutral palette with soft brown accents.</p><ul class="lined three"><li>Exposed concrete</li>
+<li>Natural stone</li>
+<li>Wood</li>
+<li>Glass</li>
+<li>Black accents</li></ul></div>
+</section>
+    
+    
+<section class="row">
+  <h2>3D visualization</h2>
+  <div class="row-content">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Living room" aria-label="Enlarge image: Double-height living room with sculptural chandelier"><img src="public/images/projects/contemporary-residence/living-room.jpg" alt="Double-height living room with sculptural chandelier" width="1536" height="864" loading="lazy"></button>
+  <figcaption>Living room</figcaption>
+</figure>
+
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Entrance façade" aria-label="Enlarge image: Façade with stone, concrete and timber entrance at dusk"><img src="public/images/projects/contemporary-residence/facade.jpg" alt="Façade with stone, concrete and timber entrance at dusk" width="1536" height="864" loading="lazy"></button>
+  <figcaption>Entrance façade</figcaption>
+</figure></div>
+</section>
+    
+  </div>
+  <nav class="neighbors" aria-label="More projects">
+    <a href="#project/pos-bloc-surabaya"><span class="muted">&larr; Previous project</span><strong>Pos Bloc Surabaya</strong></a>
+    <a href="#project/its-actuarial-lobby"><span class="muted">Next project &rarr;</span><strong>ITS Actuarial Science Lobby</strong></a>
+  </nav>
+</article>
+
+<!-- ==================== PROJECT: ITS Actuarial Science Lobby ==================== -->
+<article class="view" id="project/its-actuarial-lobby" data-title="ITS Actuarial Science Lobby" hidden>
+  <header class="shell project-header">
+    <a class="muted" href="#projects">&larr; All projects</a>
+    <div>
+      <h1>ITS Actuarial Science Lobby</h1>
+      <p>A built university lobby that works as a public co-working space, with data and world maps drawn into its walls.</p>
+    </div>
+  </header>
+  <div class="cover">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="" aria-label="Enlarge image: Render of the lobby with teal columns, shared tables and benches"><img src="public/images/projects/its-actuarial-lobby/cover.jpg" alt="Render of the lobby with teal columns, shared tables and benches" width="1536" height="864" loading="lazy"></button>
+  
+</figure></div>
+  <div class="shell">
+    <section class="overview">
+      <div class="lead"><p>A redesign of the main lobby of the ITS Department of Actuarial Science, covering the backdrop, seating area and decorative elements. The design has been built.</p></div>
+      <dl class="facts"><div><dt>Category</dt><dd>Commercial Interior, Interior Design</dd></div>
+<div><dt>Location</dt><dd>Institut Teknologi Sepuluh Nopember, Surabaya</dd></div>
+<div><dt>Project type</dt><dd>Built project, CV. Griyanggita Rumah Desain</dd></div>
+<div><dt>Role</dt><dd>Interior design intern</dd></div>
+<div><dt>Software</dt><dd>SketchUp, Enscape, LayOut, AutoCAD</dd></div></dl>
+    </section>
+    
+<section class="row">
+  <h2>Background and objectives</h2>
+  <div class="row-content"><p>The department needed a lobby that is welcoming, impressive and informative, and that reflects its modern, analytical identity.</p><ul class="lined two"><li>Create a welcoming and informative main lobby</li>
+<li>Reflect the department’s modern, analytical identity</li>
+<li>Offer the atmosphere of a public co-working space</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design concept</h2>
+  <div class="row-content"><p>A modern university lobby with the atmosphere of a public co-working space. Five words guided the design: social, international, clean, modern and comfortable.</p></div>
+</section>
+    
+<section class="row">
+  <h2>Design approach</h2>
+  <div class="row-content"><ul class="two"><li><h3>Analyze</h3><p>Study the department’s visual identity.</p></li>
+<li><h3>Visualize</h3><p>Develop the concept and present it in 3D.</p></li>
+<li><h3>Detail</h3><p>Produce engineering drawings for each element.</p></li>
+<li><h3>Build</h3><p>Realize the custom backdrop and desks.</p></li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design development</h2>
+  <div class="row-content"><p>The project began with an analysis of the department’s visual identity, followed by a concept developed and visualized in 3D. Once it was approved, detailed engineering designs were produced for each interior element, particularly the custom-made backdrop and desk.</p>
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Monochrome study" aria-label="Enlarge image: Monochrome study render of the lobby"><img src="public/images/projects/its-actuarial-lobby/render-material-study.jpg" alt="Monochrome study render of the lobby" width="1920" height="1080" loading="lazy"></button>
+  <figcaption>Monochrome study</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Space planning</h2>
+  <div class="row-content"><p>Shared desks wrap around the existing columns, and booths line the wall for smaller groups.</p>
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Furniture arrangement from above" aria-label="Enlarge image: Top view of the lobby model with furniture"><img src="public/images/projects/its-actuarial-lobby/plan-3d.jpg" alt="Top view of the lobby model with furniture" width="487" height="640" loading="lazy"></button>
+  <figcaption>Furniture arrangement from above</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Material and color</h2>
+  <div class="row-content"><p>Teal is paired with light timber and clean white, with yellow light and upholstery as accents.</p><ul class="lined three"><li>Plywood with HPL finish</li>
+<li>Painted hollow steel</li>
+<li>Glass</li>
+<li>Wall graphics</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Technical drawings</h2>
+  <div class="row-content"><div class="drawings">
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Furniture plan and schedule" aria-label="Enlarge image: Furniture plan with schedule"><img src="public/images/projects/its-actuarial-lobby/furniture-plan.jpg" alt="Furniture plan with schedule" width="789" height="726" loading="lazy"></button>
+  <figcaption>Furniture plan and schedule</figcaption>
+</figure>
+
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Column desk details" aria-label="Enlarge image: Plan, elevation and section drawings of the column desk"><img src="public/images/projects/its-actuarial-lobby/desk-details.jpg" alt="Plan, elevation and section drawings of the column desk" width="876" height="705" loading="lazy"></button>
+  <figcaption>Column desk details</figcaption>
+</figure></div></div>
+</section>
+    
+<section class="row">
+  <h2>3D visualization</h2>
+  <div class="row-content">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Column desk and booths" aria-label="Enlarge image: Render of the column desk and wall booths"><img src="public/images/projects/its-actuarial-lobby/render-seating.jpg" alt="Render of the column desk and wall booths" width="1920" height="1080" loading="lazy"></button>
+  <figcaption>Column desk and booths</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Built result</h2>
+  <div class="row-content"><div class="photos">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Africa column" aria-label="Enlarge image: Photograph of the built lobby with a map of Africa on a teal column"><img src="public/images/projects/its-actuarial-lobby/built-africa-column.jpg" alt="Photograph of the built lobby with a map of Africa on a teal column" width="960" height="1280" loading="lazy"></button>
+  <figcaption>Africa column</figcaption>
+</figure>
+
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Europe column" aria-label="Enlarge image: Photograph of the built lobby with a map of Europe on a column"><img src="public/images/projects/its-actuarial-lobby/built-europe-column.jpg" alt="Photograph of the built lobby with a map of Europe on a column" width="480" height="640" loading="lazy"></button>
+  <figcaption>Europe column</figcaption>
+</figure>
+
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Lobby view" aria-label="Enlarge image: Photograph of the finished lobby"><img src="public/images/projects/its-actuarial-lobby/built-lobby.jpg" alt="Photograph of the finished lobby" width="480" height="640" loading="lazy"></button>
+  <figcaption>Lobby view</figcaption>
+</figure></div></div>
+</section>
+  </div>
+  <nav class="neighbors" aria-label="More projects">
+    <a href="#project/contemporary-residence"><span class="muted">&larr; Previous project</span><strong>Contemporary Residence</strong></a>
+    <a href="#project/bank-jatim-office"><span class="muted">Next project &rarr;</span><strong>Bank Jatim Office</strong></a>
+  </nav>
+</article>
+
+<!-- ==================== PROJECT: Bank Jatim Office ==================== -->
+<article class="view" id="project/bank-jatim-office" data-title="Bank Jatim Office" hidden>
+  <header class="shell project-header">
+    <a class="muted" href="#projects">&larr; All projects</a>
+    <div>
+      <h1>Bank Jatim Office</h1>
+      <p>An open workplace for several bank divisions, organized around the efficiency of a honeycomb.</p>
+    </div>
+  </header>
+  <div class="cover">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="" aria-label="Enlarge image: Open office with clustered desks, blue columns and hexagonal stools"><img src="public/images/projects/bank-jatim-office/cover.jpg" alt="Open office with clustered desks, blue columns and hexagonal stools" width="1536" height="864" loading="lazy"></button>
+  
+</figure></div>
+  <div class="shell">
+    <section class="overview">
+      <div class="lead"><p>An office interior for divisions including strategic planning, subsidiary management, risk management, IT and compliance. I worked on this project from concept to completion.</p></div>
+      <dl class="facts"><div><dt>Category</dt><dd>Commercial Interior, Interior Design</dd></div>
+<div><dt>Project type</dt><dd>Office project, CV. Griyanggita Rumah Desain</dd></div>
+<div><dt>Role</dt><dd>Interior design intern, concept to completion</dd></div>
+<div><dt>Software</dt><dd>SketchUp, Enscape, LayOut, AutoCAD</dd></div></dl>
+    </section>
+    
+<section class="row">
+  <h2>Background and objectives</h2>
+  <div class="row-content"><p>The design area occupies one wing of an existing office floor, ending in two rounded bays.</p><ul class="lined two"><li>Encourage communication and agile collaboration among staff</li>
+<li>Create a workspace that is fresh, focused and productive</li>
+<li>Bring plants and bright light into the interior</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design concept</h2>
+  <div class="row-content"><p>The concept, Collaborative Hive, is inspired by the efficient structure of a honeycomb. The bee is also a symbol of goodness and enduring usefulness.</p></div>
+</section>
+    
+<section class="row">
+  <h2>Design approach</h2>
+  <div class="row-content"><ul class="two"><li><h3>Cluster</h3><p>Open workstation groups support quick collaboration.</p></li>
+<li><h3>Repeat the hexagon</h3><p>Seating, lighting and glass share one geometry.</p></li>
+<li><h3>Add life</h3><p>Plants and wood accents balance a bold palette.</p></li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design development</h2>
+  <div class="row-content"><p>The honeycomb becomes visible through hexagonal modular seating in communal areas, hexagonal ceiling lights and patterned glass partitions.</p></div>
+</section>
+    
+<section class="row">
+  <h2>Space planning</h2>
+  <div class="row-content"><p>Workstations are arranged in open clusters to support communication between staff, with dedicated meeting rooms alongside.</p>
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Design area on the existing floor plan" aria-label="Enlarge image: Existing floor plan with the design area highlighted"><img src="public/images/projects/bank-jatim-office/design-area.jpg" alt="Existing floor plan with the design area highlighted" width="1254" height="718" loading="lazy"></button>
+  <figcaption>Design area on the existing floor plan</figcaption>
+</figure></div>
+</section>
+    
+<section class="row">
+  <h2>Material and color</h2>
+  <div class="row-content"><p>A bold, professional palette is complemented by wood accents, bright lighting and plants.</p><ul class="palette"><li><span style="background:#7A7B7F"></span>Slate grey<small>#7A7B7F</small></li>
+<li><span style="background:#B5B4B2"></span>Light grey<small>#B5B4B2</small></li>
+<li><span style="background:#B5A993"></span>Warm beige<small>#B5A993</small></li>
+<li><span style="background:#EBE8E2"></span>Off-white<small>#EBE8E2</small></li>
+<li><span style="background:#4F82AE"></span>Blue<small>#4F82AE</small></li>
+<li><span style="background:#932A2C"></span>Red<small>#932A2C</small></li></ul></div>
+</section>
+    
+    
+<section class="row">
+  <h2>3D visualization</h2>
+  <div class="row-content">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Meeting room" aria-label="Enlarge image: Meeting room with hexagonal lighting and patterned glass"><img src="public/images/projects/bank-jatim-office/meeting-room.jpg" alt="Meeting room with hexagonal lighting and patterned glass" width="1920" height="1080" loading="lazy"></button>
+  <figcaption>Meeting room</figcaption>
+</figure>
+
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Open office" aria-label="Enlarge image: Open office with hexagonal ceiling lights"><img src="public/images/projects/bank-jatim-office/open-office.jpg" alt="Open office with hexagonal ceiling lights" width="1152" height="648" loading="lazy"></button>
+  <figcaption>Open office</figcaption>
+</figure>
+
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Workstations" aria-label="Enlarge image: Workstations beside planted dividers"><img src="public/images/projects/bank-jatim-office/workstations.jpg" alt="Workstations beside planted dividers" width="1152" height="648" loading="lazy"></button>
+  <figcaption>Workstations</figcaption>
+</figure></div>
+</section>
+    
+  </div>
+  <nav class="neighbors" aria-label="More projects">
+    <a href="#project/its-actuarial-lobby"><span class="muted">&larr; Previous project</span><strong>ITS Actuarial Science Lobby</strong></a>
+    <a href="#project/its-lake-landscape"><span class="muted">Next project &rarr;</span><strong>ITS Lake Landscape</strong></a>
+  </nav>
+</article>
+
+<!-- ==================== PROJECT: ITS Lake Landscape ==================== -->
+<article class="view" id="project/its-lake-landscape" data-title="ITS Lake Landscape" hidden>
+  <header class="shell project-header">
+    <a class="muted" href="#projects">&larr; All projects</a>
+    <div>
+      <h1>ITS Lake Landscape</h1>
+      <p>A campus lake turned from passive scenery into public space for gathering, discussion and student events.</p>
+    </div>
+  </header>
+  <div class="cover">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="" aria-label="Enlarge image: Lakeside entrance steps and crossing at sunset"><img src="public/images/projects/its-lake-landscape/cover.jpg" alt="Lakeside entrance steps and crossing at sunset" width="1152" height="648" loading="lazy"></button>
+  
+</figure></div>
+  <div class="shell">
+    <section class="overview">
+      <div class="lead"><p>Danau Graha ITS is designed as a vibrant campus public space that activates the lakeside through creative student activities. My contribution was 3D modeling and rendering.</p></div>
+      <dl class="facts"><div><dt>Category</dt><dd>Masterplanning, Architecture, 3D Visualization</dd></div>
+<div><dt>Location</dt><dd>Danau Graha ITS, Surabaya</dd></div>
+<div><dt>Project type</dt><dd>Landscape project, CV. Griyanggita Rumah Desain</dd></div>
+<div><dt>Role</dt><dd>3D modeling and rendering</dd></div>
+<div><dt>Software</dt><dd>SketchUp, Enscape, LayOut, AutoCAD</dd></div></dl>
+    </section>
+    
+<section class="row">
+  <h2>Background and objectives</h2>
+  <div class="row-content"><p>The lake had been a passive element of the campus landscape.</p><ul class="lined two"><li>Provide flexible spaces for gathering, discussion and creation</li>
+<li>Host community events beside the water</li>
+<li>Make the lake an active hub for student interaction and expression</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design concept</h2>
+  <div class="row-content"><p>The design brings student life to the water’s edge with open plazas, planting and a café.</p>
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Existing site" aria-label="Enlarge image: Aerial photograph of the existing lake"><img src="public/images/projects/its-lake-landscape/existing-site.jpg" alt="Aerial photograph of the existing lake" width="2112" height="1583" loading="lazy"></button>
+  <figcaption>Existing site</figcaption>
+</figure></div>
+</section>
+    
+    
+<section class="row">
+  <h2>Design development</h2>
+  <div class="row-content"><p>The café and its surroundings were built as a detailed 3D model before final rendering.</p>
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Modeling process: café entrance" aria-label="Enlarge image: Monochrome model view of the café entrance"><img src="public/images/projects/its-lake-landscape/cafe-model-01.jpg" alt="Monochrome model view of the café entrance" width="996" height="634" loading="lazy"></button>
+  <figcaption>Modeling process: café entrance</figcaption>
+</figure>
+
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Modeling process: café and path" aria-label="Enlarge image: Monochrome model view of the café and path"><img src="public/images/projects/its-lake-landscape/cafe-model-02.jpg" alt="Monochrome model view of the café and path" width="1000" height="635" loading="lazy"></button>
+  <figcaption>Modeling process: café and path</figcaption>
+</figure></div>
+</section>
+    
+    
+    
+<section class="row">
+  <h2>Technical drawings</h2>
+  <div class="row-content"><div class="drawings">
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Site plan" aria-label="Enlarge image: Site plan of the lake, parking and roundabout"><img src="public/images/projects/its-lake-landscape/site-plan.jpg" alt="Site plan of the lake, parking and roundabout" width="1288" height="738" loading="lazy"></button>
+  <figcaption>Site plan</figcaption>
+</figure></div></div>
+</section>
+    
+<section class="row">
+  <h2>3D visualization</h2>
+  <div class="row-content">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Lakeside plaza" aria-label="Enlarge image: Aerial render of the circular lakeside plaza"><img src="public/images/projects/its-lake-landscape/lakeside-plaza.jpg" alt="Aerial render of the circular lakeside plaza" width="836" height="471" loading="lazy"></button>
+  <figcaption>Lakeside plaza</figcaption>
+</figure></div>
+</section>
+    
+  </div>
+  <nav class="neighbors" aria-label="More projects">
+    <a href="#project/bank-jatim-office"><span class="muted">&larr; Previous project</span><strong>Bank Jatim Office</strong></a>
+    <a href="#project/modern-tropical-residence"><span class="muted">Next project &rarr;</span><strong>Modern Tropical Residence</strong></a>
+  </nav>
+</article>
+
+<!-- ==================== PROJECT: Modern Tropical Residence ==================== -->
+<article class="view" id="project/modern-tropical-residence" data-title="Modern Tropical Residence" hidden>
+  <header class="shell project-header">
+    <a class="muted" href="#projects">&larr; All projects</a>
+    <div>
+      <h1>Modern Tropical Residence</h1>
+      <p>A calm home interior of dark timber, stone and lush planting under warm light.</p>
+    </div>
+  </header>
+  <div class="cover">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="" aria-label="Enlarge image: Kitchen with dark timber cabinets, stone island and glass pendants"><img src="public/images/projects/modern-tropical-residence/cover.jpg" alt="Kitchen with dark timber cabinets, stone island and glass pendants" width="2000" height="1500" loading="lazy"></button>
+  
+</figure></div>
+  <div class="shell">
+    <section class="overview">
+      <div class="lead"><p>A home interior that combines natural materials, warm neutral tones and lush greenery in a comfortable, elegant setting.</p></div>
+      <dl class="facts"><div><dt>Category</dt><dd>Interior Design, 3D Visualization</dd></div>
+<div><dt>Project type</dt><dd>Personal project</dd></div>
+<div><dt>Role</dt><dd>Interior designer and 3D visualizer</dd></div>
+<div><dt>Software</dt><dd>SketchUp, Enscape, LayOut</dd></div></dl>
+    </section>
+    
+<section class="row">
+  <h2>Objectives</h2>
+  <div class="row-content"><ul class="lined two"><li>Create a comfortable, nature-inspired atmosphere</li>
+<li>Keep the open layout modern and functional</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Design concept</h2>
+  <div class="row-content"><p>A Modern Tropical approach. Wood accents, stone finishes, tropical plants and warm-white lighting set a relaxed character, while the open arrangement and contemporary materials keep it practical.</p>
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Living area toward the kitchen" aria-label="Enlarge image: Living area with blossom arrangement and kitchen behind"><img src="public/images/projects/modern-tropical-residence/living-detail.jpg" alt="Living area with blossom arrangement and kitchen behind" width="1920" height="1080" loading="lazy"></button>
+  <figcaption>Living area toward the kitchen</figcaption>
+</figure></div>
+</section>
+    
+    
+    
+<section class="row">
+  <h2>Space planning</h2>
+  <div class="row-content"><p>The living area is a warm space of wood, stone and tropical greenery. The entrance is a transitional space that uses exposed brick, wood panels and decorative elements to strengthen the modern-natural character of the home.</p></div>
+</section>
+    
+<section class="row">
+  <h2>Material and color</h2>
+  <div class="row-content"><p>Neutral tones and warm lighting bring the natural finishes together.</p><ul class="lined three"><li>Wood panels</li>
+<li>Stone</li>
+<li>Exposed brick</li>
+<li>Tropical planting</li></ul></div>
+</section>
+    
+    
+<section class="row">
+  <h2>3D visualization</h2>
+  <div class="row-content">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Living room and indoor garden" aria-label="Enlarge image: Living room opening to an indoor garden"><img src="public/images/projects/modern-tropical-residence/living-room.jpg" alt="Living room opening to an indoor garden" width="1200" height="900" loading="lazy"></button>
+  <figcaption>Living room and indoor garden</figcaption>
+</figure>
+
+<figure class="">
+  <button type="button" class="zoomable" data-caption="Entrance" aria-label="Enlarge image: Entrance with exposed brick, lattice screen and oval mirror"><img src="public/images/projects/modern-tropical-residence/entrance.jpg" alt="Entrance with exposed brick, lattice screen and oval mirror" width="1200" height="900" loading="lazy"></button>
+  <figcaption>Entrance</figcaption>
+</figure></div>
+</section>
+    
+  </div>
+  <nav class="neighbors" aria-label="More projects">
+    <a href="#project/its-lake-landscape"><span class="muted">&larr; Previous project</span><strong>ITS Lake Landscape</strong></a>
+    <a href="#project/furniture-drawings"><span class="muted">Next project &rarr;</span><strong>Furniture &amp; Signage Drawings</strong></a>
+  </nav>
+</article>
+
+<!-- ==================== PROJECT: Furniture &amp; Signage Drawings ==================== -->
+<article class="view" id="project/furniture-drawings" data-title="Furniture &amp; Signage Drawings" hidden>
+  <header class="shell project-header">
+    <a class="muted" href="#projects">&larr; All projects</a>
+    <div>
+      <h1>Furniture &amp; Signage Drawings</h1>
+      <p>Dimensioned drawings for desks, cabinets, wall ornament and totem signage, with materials and finishes specified.</p>
+    </div>
+  </header>
+  <div class="cover contain">
+<figure class="">
+  <button type="button" class="zoomable" data-caption="" aria-label="Enlarge image: Exploded axonometric of a cabinet with teal doors"><img src="public/images/projects/furniture-drawings/cover.jpg" alt="Exploded axonometric of a cabinet with teal doors" width="947" height="755" loading="lazy"></button>
+  
+</figure></div>
+  <div class="shell">
+    <section class="overview">
+      <div class="lead"><p>A selection of drawings for custom furniture and signage. The sheets combine plans, elevations, sections and isometric views with dimensions, materials and finishes.</p></div>
+      <dl class="facts"><div><dt>Category</dt><dd>Interior Design</dd></div>
+<div><dt>Project type</dt><dd>Production drawings</dd></div>
+<div><dt>Role</dt><dd>Drafter</dd></div></dl>
+    </section>
+    
+    
+    
+    
+    
+    
+<section class="row">
+  <h2>Material and color</h2>
+  <div class="row-content"><ul class="lined three"><li>Plywood with HPL finish</li>
+<li>Hollow steel frame</li>
+<li>Glass</li>
+<li>Aluminum composite panel</li></ul></div>
+</section>
+    
+<section class="row">
+  <h2>Technical drawings</h2>
+  <div class="row-content"><div class="drawings">
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Cabinet: elevations, section and detail" aria-label="Enlarge image: Cabinet elevations, section and detail"><img src="public/images/projects/furniture-drawings/cabinet-sheet.jpg" alt="Cabinet elevations, section and detail" width="788" height="599" loading="lazy"></button>
+  <figcaption>Cabinet: elevations, section and detail</figcaption>
+</figure>
+
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Screened desk" aria-label="Enlarge image: Screened desk drawings"><img src="public/images/projects/furniture-drawings/focus-booth.jpg" alt="Screened desk drawings" width="810" height="616" loading="lazy"></button>
+  <figcaption>Screened desk</figcaption>
+</figure>
+
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Long desk" aria-label="Enlarge image: Long desk drawings"><img src="public/images/projects/furniture-drawings/long-desk.jpg" alt="Long desk drawings" width="834" height="652" loading="lazy"></button>
+  <figcaption>Long desk</figcaption>
+</figure>
+
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Single desk" aria-label="Enlarge image: Single desk drawings"><img src="public/images/projects/furniture-drawings/single-desk.jpg" alt="Single desk drawings" width="843" height="584" loading="lazy"></button>
+  <figcaption>Single desk</figcaption>
+</figure>
+
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Sail ornament" aria-label="Enlarge image: Sail-shaped ornament drawings"><img src="public/images/projects/furniture-drawings/sail-ornament.jpg" alt="Sail-shaped ornament drawings" width="780" height="637" loading="lazy"></button>
+  <figcaption>Sail ornament</figcaption>
+</figure>
+
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Directory totem" aria-label="Enlarge image: Exploded view of a directory totem"><img src="public/images/projects/furniture-drawings/totem-signage-01.jpg" alt="Exploded view of a directory totem" width="608" height="535" loading="lazy"></button>
+  <figcaption>Directory totem</figcaption>
+</figure>
+
+<figure class="drawing">
+  <button type="button" class="zoomable" data-caption="Information totem" aria-label="Enlarge image: Exploded view of an information totem"><img src="public/images/projects/furniture-drawings/totem-signage-02.jpg" alt="Exploded view of an information totem" width="634" height="636" loading="lazy"></button>
+  <figcaption>Information totem</figcaption>
+</figure></div></div>
+</section>
+    
+    
+  </div>
+  <nav class="neighbors" aria-label="More projects">
+    <a href="#project/modern-tropical-residence"><span class="muted">&larr; Previous project</span><strong>Modern Tropical Residence</strong></a>
+    <a href="#project/benoa-cruise-terminal"><span class="muted">Next project &rarr;</span><strong>Benoa Cruise Terminal</strong></a>
+  </nav>
+</article>
+</main>
+
+<!-- ==================== CONTACT ==================== -->
+<section class="contact section" id="contact">
+  <div class="shell split wide">
+    <div>
+      <h2>Let’s talk about your next space.</h2>
+      <p>I am open to positions and collaborations with interior, architecture and development teams in Indonesia and abroad.</p>
+      <a class="button" href="public/documents/CV-Usep-Sopian.pdf" download>Download CV</a>
+    </div>
+    <ul class="channels">
+      <li><a href="mailto:usepsopian69@gmail.com"><span>Email</span>usepsopian69@gmail.com</a></li>
+<li><a href="https://wa.me/6282117961045?text=Hello%20Usep%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noreferrer"><span>WhatsApp</span>+62 821 1796 1045</a></li>
+<li><a href="https://www.linkedin.com/in/usep-sopian/" target="_blank" rel="noreferrer"><span>LinkedIn</span>linkedin.com/in/usep-sopian</a></li>
+<li><a href="https://www.instagram.com/usep_spn/" target="_blank" rel="noreferrer"><span>Instagram</span>@usep_spn</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="shell"><p>&copy; 2026 Usep Sopian S.Ds.</p></div>
+</footer>
+
+<dialog aria-label="Image viewer">
+  <div><span id="viewer-count"></span><button type="button" id="viewer-close">Close</button></div>
+  <img src="data:," alt="">
+  <div><button type="button" id="viewer-previous">&larr; Previous</button><span id="viewer-caption" aria-live="polite"></span><button type="button" id="viewer-next">Next &rarr;</button></div>
+</dialog>
+
+<script>
+const $ = (selector) => document.querySelector(selector);
+const $$ = (selector, parent = document) => [...parent.querySelectorAll(selector)];
+
+/* ---- Pages: "#project/..." shows a project, anything else shows the home page ---- */
+const siteTitle = document.title;
+
+function showView() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const target = document.getElementById(id);
+  const project = target?.matches("article.view") ? target : null;
+  const view = project ?? $("#home");
+
+  $$(".view").forEach((element) => (element.hidden = element !== view));
+  document.title = project ? project.dataset.title + " | " + siteTitle.split(" | ")[0] : siteTitle;
+  if (project || !target) window.scrollTo({ top: 0, behavior: "instant" });
+  else target.scrollIntoView();
+}
+
+window.addEventListener("hashchange", showView);
+showView();
+
+/* ---- Mobile menu ---- */
+const menu = $(".menu");
+const menuButton = $(".menu-button");
+
+function setMenu(open) {
+  menu.classList.toggle("open", open);
+  menuButton.setAttribute("aria-expanded", open);
+  menuButton.textContent = open ? "Close" : "Menu";
+  document.body.style.overflow = open ? "hidden" : "";
+}
+
+menuButton.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+$$(".menu a, .logo").forEach((link) => link.addEventListener("click", () => setMenu(false)));
+window.addEventListener("keydown", (event) => event.key === "Escape" && setMenu(false));
+window.matchMedia("(min-width: 64rem)").addEventListener("change", () => setMenu(false));
+
+/* ---- Project filter ---- */
+function filterProjects(category) {
+  $$(".filters button").forEach((button) => button.setAttribute("aria-pressed", button.dataset.filter === category));
+  $$(".card").forEach((card) => {
+    card.hidden = category !== "All" && !card.dataset.categories.split("|").includes(category);
+  });
+}
+
+$$("[data-filter]").forEach((element) => element.addEventListener("click", () => filterProjects(element.dataset.filter)));
+
+/* ---- Full-screen image viewer ---- */
+const viewer = $("dialog");
+let images = [];
+let current = 0;
+
+function showImage(index) {
+  current = (index + images.length) % images.length;
+  const image = images[current].querySelector("img");
+  $("dialog img").src = image.src;
+  $("dialog img").alt = image.alt;
+  $("#viewer-caption").textContent = images[current].dataset.caption;
+  $("#viewer-count").textContent = current + 1 + " of " + images.length;
+}
+
+$$(".zoomable").forEach((button) =>
+  button.addEventListener("click", () => {
+    images = $$(".zoomable", button.closest(".view"));
+    showImage(images.indexOf(button));
+    viewer.showModal();
+    document.body.style.overflow = "hidden";
+  }),
+);
+
+$("#viewer-close").addEventListener("click", () => viewer.close());
+$("#viewer-previous").addEventListener("click", () => showImage(current - 1));
+$("#viewer-next").addEventListener("click", () => showImage(current + 1));
+viewer.addEventListener("close", () => (document.body.style.overflow = ""));
+viewer.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowRight") showImage(current + 1);
+  if (event.key === "ArrowLeft") showImage(current - 1);
+});
+</script>
+</body>
+</html>
